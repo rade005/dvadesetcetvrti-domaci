@@ -4,7 +4,7 @@ import {useState, useEffect} from "react";
 import {collection, getDocs, addDoc, deleteDoc, updateDoc, doc} from "firebase/firestore";
 import { db } from "@/app/firebase/firebase";
 
-export default function ProductsCRUD() {
+export default function ProizvodiCRUD() {
     const [proizvodi, setProizvodi] = useState([]);
     const [ime, setIme] = useState("");
     const [cena, setCena] = useState("");
